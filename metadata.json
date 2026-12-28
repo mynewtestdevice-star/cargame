@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Drive",
+  "description": "A premium 3D open-world urban driving game built for desktop and mobile browsers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
